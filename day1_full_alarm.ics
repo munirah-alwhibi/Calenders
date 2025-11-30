@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//Riyadh Philosophy Conference 2025//EN
+BEGIN:VEVENT
+UID:20251204-full-day@riyadh-philosophy
+SUMMARY:اليوم الأول – مؤتمر الفلسفة
+DESCRIPTION:جدول اليوم الأول (4 ديسمبر 2025):
+2:00–3:00 م — الكلمة الافتتاحية
+3:00–4:00 م — طبيعة التفلسف وطرقه في الفكر الشرق والغرب
+4:00–5:00 م — أصول التفلسف في الشرق والغرب
+5:00–6:00 م — التفلسف والأخلاق وأفق المطلق بين الشرق والغرب
+6:00–7:00 م — ماهية التفلسف وطبيعته
+7:00–8:00 م — مستقبل تعليم الفلسفة في العالم العربي
+
+المتحدثون: راجعي بطاقة الأجندة الرسمية للمؤتمر للأسماء الكاملة لكل جلسة.
+LOCATION:مكتبة الملك فهد الوطنية - الرياض
+DTSTART;TZID=Asia/Riyadh:20251204T000000
+DTEND;TZID=Asia/Riyadh:20251205T000000
+BEGIN:VALARM
+TRIGGER;TZID=Asia/Riyadh;VALUE=DATE-TIME:20251204T000000
+ACTION:DISPLAY
+DESCRIPTION:تذكير ببداية اليوم الأول – مؤتمر الفلسفة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

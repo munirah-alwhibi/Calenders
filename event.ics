@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:أمسية أنى – من الإنسان الفائِق إلى الإنسان الوّاقِف
+DESCRIPTION:لقاء مع د. عبدالرزاق بعلقروز – الأربعاء 3 ديسمبر 2025 – مساحة لفة لمبة بالرياض.
+LOCATION:مساحة لفة لمبة - الرياض
+DTSTART:20251203T170000Z
+DTEND:20251203T190000Z
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:تذكير قبل الحدث بيوم
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:تذكير قبل الحدث بساعتين
+END:VALARM
+END:VEVENT
+END:VCALENDAR
